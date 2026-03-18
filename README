@@ -1,0 +1,21 @@
+# My Docker + AWS Project
+
+# What I built
+I deployed a nginx web server on AWS EC2 using Docker.
+I created my own Dockerfile and built a custom image.
+The webpage is accessible via the EC2 public IP.## Why I built this
+To understand how Docker and AWS work together
+in real world deployments.
+
+# Tools I used
+- Docker
+- AWS EC2
+- Linux
+- Nginx
+
+# Steps I followed
+1. Created index.html with custom content
+2. Wrote Dockerfile to containerize Nginx
+3. Built image using docker build
+4. Ran container on EC2 using docker run
+5. Opened webpage using public IP in browser
